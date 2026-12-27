@@ -38,13 +38,13 @@
 		"prepare": "vp config"
 	},
 	"devDependencies": {
-		"@celados/harness": "^0.3.8",
+		"@celados/harness": "^0.3.10",
 		"@types/bun": "^1.4.5",
-		"fallow": "^3.58.0",
+		"fallow": "^3.59.1",
 		"sh-syntax": "^0.8.7",
-		"tsrs": "^7.1.0-rc.5",
+		"tsrs": "^7.1.0",
 		"typescript": "^7.0.2",
-		"vite-plus": "^1.11.0"
+		"vite-plus": "^1.12.0"
 	},
 	"engines": {
 		"bun": ">=1.4.0"
